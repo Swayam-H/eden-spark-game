@@ -1,0 +1,8 @@
+guid:t="01a292a1-dbc2-75bf-8a38-c4812f1ac233"
+assetType:i=0
+filter:t="Bilinear"
+addressing:t="Wrap"
+anisotropicLevel:i=4
+generateMipLevels:b=yes
+usage:t="Color"
+compressTexture:b=no

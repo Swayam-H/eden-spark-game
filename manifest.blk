@@ -1,0 +1,8 @@
+title:t="My 3d sample"
+description:t="Write your game description here"
+project_guid:t="01a2922b-af6d-77ea-bcfe-510144fa615d"
+defaultPrefab:t="01a292ea-062b-7341-b71d-93dfe813464a"
+type:i=3
+author:t="Swayam#4"
+numberOfPlayers:t="single"
+hdRendering:b=no
